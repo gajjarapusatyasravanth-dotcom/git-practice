@@ -1,2 +1,3 @@
 Day 1 : Learning Git
 Git has 3 areas : working, staging, repository
+python notes
